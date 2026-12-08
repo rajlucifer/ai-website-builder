@@ -7,6 +7,7 @@ import authRouter from "./routes/auth.routes.js";
 import cookieParser from "cookie-parser";
 import cors from "cors";
 import userRouter from "./routes/user.routes.js";
+import websiteRoutes from "./routes/website.routes.js";
 
 const app = express();
 
@@ -19,6 +20,7 @@ app.use(cors({
 //middleware 
 app.use("/api/auth",authRouter)
 app.use("/api/user",userRouter)
+app.use("/api/website",websiteRoutes)
 const port = process.env.PORT||5000;
 
 
