@@ -54,7 +54,7 @@ const NavBar = ({ open, close }) => {
                         {!userData ? <button onClick={open} className="border-2 border-white/20 hover:bg-white/10 rounded-lg px-4 py-2 text-sm">Get Started</button>
                             : <div className="relative">
                                 <button onClick={() => setOpenProfile(!openProfile)} className="rounded-full overflow-hidden"><img src={userData.data.user.avatar || `https://ui-avatars.com/api/?name=${userData.data.user.name}`}
-                                    alt="avatar" width="30" height="30"  ></img>
+                                    alt="avatar" width="30" height="30"  referrerPolicy="no-referrer" ></img>
                                 </button>
                                 <AnimatePresence>
                                     {
